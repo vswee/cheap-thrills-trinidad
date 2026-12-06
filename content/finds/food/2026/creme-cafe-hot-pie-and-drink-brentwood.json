@@ -6,10 +6,10 @@
   "title": "Crème Café Hot Pie and Drink",
   "summary": "Weekday morning pie and drink special",
   "description": "Choose from a Beef, Chicken or Veggie Pie, paired with your choice of Coffee, Tea or Juice",
-  "status": "published",
+  "status": "expired",
   "confidence": "high",
   "createdAt": "2026-11-15T19:23:06.814Z",
-  "updatedAt": "2026-11-15T19:23:06.814Z",
+  "updatedAt": "2026-12-06T21:17:44.594Z",
   "publishedAt": "2026-11-15T19:23:06.814Z",
   "checkedAt": "2026-11-15T19:23:06.814Z",
   "places": [
@@ -55,7 +55,7 @@
     "service": "Cloudflare Workers AI",
     "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
   },
-  "editorialNote": "Verified on Facebook, but dairy-free status of pie and drink options unknown",
+  "editorialNote": "Verified on Facebook, but dairy-free status of pie and drink options unknown Hidden after 21 days without a fresh validity check.",
   "food": {
     "items": [
       "Beef Pie",
