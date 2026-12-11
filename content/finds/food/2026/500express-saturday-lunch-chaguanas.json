@@ -6,10 +6,10 @@
   "title": "500Express Saturday Lunch",
   "summary": "Saturday lunch from 12:00-2:00pm",
   "description": "One weekly menu, limited batch, pickup only",
-  "status": "published",
+  "status": "expired",
   "confidence": "high",
   "createdAt": "2026-11-19T21:34:08.323Z",
-  "updatedAt": "2026-11-19T21:34:08.323Z",
+  "updatedAt": "2026-12-11T06:36:01.983Z",
   "publishedAt": "2026-11-19T21:34:08.323Z",
   "checkedAt": "2026-11-19T21:34:08.323Z",
   "places": [
@@ -55,7 +55,7 @@
     "service": "Cloudflare Workers AI",
     "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
   },
-  "editorialNote": "verified by official source",
+  "editorialNote": "verified by official source Hidden after 21 days without a fresh validity check.",
   "food": {
     "items": [
       "Saturday lunch"
