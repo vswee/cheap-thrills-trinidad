@@ -6,10 +6,10 @@
   "title": "Nube Nueve’s Wine & Dine Wednesdays",
   "summary": "TT$150 for pasta, sauce, protein and wine",
   "description": "Visit North & South. Call 237-9967 or 715-7574.",
-  "status": "published",
+  "status": "expired",
   "confidence": "high",
   "createdAt": "2026-11-26T22:21:25.933Z",
-  "updatedAt": "2026-11-26T22:21:25.933Z",
+  "updatedAt": "2026-12-18T18:07:55.823Z",
   "publishedAt": "2026-11-26T22:21:25.933Z",
   "checkedAt": "2026-11-26T22:21:25.933Z",
   "places": [
@@ -54,7 +54,7 @@
     "service": "Cloudflare Workers AI",
     "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
   },
-  "editorialNote": "Verify dietary fit and price with the venue",
+  "editorialNote": "Verify dietary fit and price with the venue Hidden after 21 days without a fresh validity check.",
   "food": {
     "items": [
       "pasta",
